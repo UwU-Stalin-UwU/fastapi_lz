@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+jinja2
+pandas
+python-multipart
+bcrypt
+httpx
+PyYAML>=6.0
+cryptography

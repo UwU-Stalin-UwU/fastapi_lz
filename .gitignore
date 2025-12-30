@@ -1,0 +1,9 @@
+__pycache__
+.venv
+logs/access.log
+logs/app.log
+users.csv
+.env
+security/cert.pem
+security/key.pem
+instructoin.txt
